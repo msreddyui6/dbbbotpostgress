@@ -1,0 +1,11 @@
+---
+application: 
+- name: dbbootbtppg
+  path:target\dbboot-0.0.1-SNAPSHOT.war
+  random-route: true
+  memory: 512M
+  buildpacks:
+    - sap_java_buildpack
+  services:
+    - dbbootbtppg-service
+  
